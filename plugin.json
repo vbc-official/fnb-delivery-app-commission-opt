@@ -1,0 +1,17 @@
+{
+  "name": "fnb-delivery-app-commission-opt",
+  "displayName": "Tối ưu giá bán và chiết khấu trên GrabFood, ShopeeFood, BeFood",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/fnb-delivery-app-commission-opt",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Tối ưu giá bán và chiết khấu trên GrabFood, ShopeeFood, BeFood - Tính toán cấu trúc giá bán riêng cho kênh giao đồ ăn trực tuyến (Delivery App) | AI Skill F&B & Lưu trú",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill fnb-delivery-app-commission-opt cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho fnb-delivery-app-commission-opt"
+  ]
+}
